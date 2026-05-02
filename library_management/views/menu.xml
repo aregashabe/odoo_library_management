@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Parent menu -->
+    <menuitem id="menu_library_root" 
+              name="Library"
+               action="action_library_books"
+              sequence="10"/>
+
+    <!-- Books Submenu -->
+    <menuitem id="menu_books" 
+              name="Books"
+              parent="menu_library_root"
+              action="action_library_books"
+              sequence="10"
+              groups="group_library_user,group_library_manager"/> 
+
+    <!-- Loans Submenu -->
+    <menuitem id="menu_loans" 
+              name="Loans"
+              parent="menu_library_root"
+              action="action_loans"
+              sequence="20"
+              groups="group_library_user,group_library_manager"/>
+
+    <!-- Configuration Menu - ONLY Library Manager -->
+    <menuitem id="menu_library_configuration" 
+              name="Configuration"
+              parent="menu_library_root"
+              sequence="100"
+              groups="group_library_manager"/>
+
+    <!-- REMOVE this line if you don't have action_library_settings -->
+    <!-- <menuitem id="menu_library_settings" 
+              name="Settings"
+              parent="menu_library_configuration"
+              action="action_library_settings"
+              sequence="10"
+              groups="group_library_manager"/> -->
+
+</odoo>

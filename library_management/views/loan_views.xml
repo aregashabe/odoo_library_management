@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_loan_tree" model="ir.ui.view">
+        <field name="name">library.loan.tree</field>
+        <field name="model">library.loan</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="book_id" string="Book Title"/>
+                <field name="partner_id" string="Member"/>
+                <field name="loan_date" string="Loan Date"/>
+                <field name="return_date" string="Return Date"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_loan_form" model="ir.ui.view">
+        <field name="name">library.loan.form</field>
+        <field name="model">library.loan</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="book_id" string="Book"/>
+                        <field name="partner_id" string="Member"/>
+                        <field name="loan_date" string="Loan Date"/>
+                        <field name="return_date" string="Return Date"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- IMPORTANT: The ID here must match menu.xml -->
+    <record id="action_loans" model="ir.actions.act_window">
+        <field name="name">Loans</field>
+        <field name="res_model">library.loan</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create your first loan!
+            </p>
+            <p>
+                Track book loans to members.
+            </p>
+        </field>
+    </record>
+</odoo>

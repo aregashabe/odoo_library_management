@@ -1,0 +1,9 @@
+<odoo>
+    <record id="group_library_user" model="res.groups">
+        <field name="name">Library User</field>
+    </record>
+
+    <record id="group_library_manager" model="res.groups">
+        <field name="name">Library Manager</field>
+    </record>
+</odoo>
